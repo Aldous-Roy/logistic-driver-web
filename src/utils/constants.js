@@ -1,0 +1,27 @@
+export const StopStatus = {
+  PENDING: 'PENDING',
+  ROUTED: 'ROUTED',
+  OUT_FOR_DELIVERY: 'OUT_FOR_DELIVERY',
+  DELIVERED: 'DELIVERED',
+  FAILED: 'FAILED',
+};
+
+export const RouteStatus = {
+  DRAFT: 'DRAFT',
+  PUBLISHED: 'PUBLISHED',
+  ACTIVE: 'ACTIVE',
+  COMPLETED: 'COMPLETED',
+  CANCELLED: 'CANCELLED',
+};
+
+export const Role = {
+  DRIVER: 'DRIVER',
+  DISPATCHER: 'DISPATCHER',
+};
+
+export const PodRequirement = {
+  SIGNATURE_REQUIRED: 'SIGNATURE_REQUIRED',
+  PHOTO_REQUIRED: 'PHOTO_REQUIRED',
+  ANY: 'ANY',
+  NONE: 'NONE',
+};
